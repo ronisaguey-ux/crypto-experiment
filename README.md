@@ -1,4 +1,8 @@
-# crypto-shit-exploder
+# crypto-experiment
+
+***NOTE THIS REPO IS NO LONGER MAINTAINED BY ME***
+
+
 
 Find the Solana wallets that are actually good, paper-trade every move they make
 with realistic costs, score them on skill rather than luck, and only act when
